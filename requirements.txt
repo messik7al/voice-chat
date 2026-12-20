@@ -1,0 +1,7 @@
+aiohttp
+pycryptodome
+protobuf>=6.30.0
+yt-dlp[default]
+imageio-ffmpeg
+google-play-scraper
+requests
